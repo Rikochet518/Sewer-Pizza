@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:25:50.235Z",
+  "updated": "2026-12-07T08:25:23.197Z",
   "sample": false,
   "items": [
     {
@@ -8,13 +8,6 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHVrckRVY3owZWNKTXlnQmM4b09sc1huNUlEMHNtdmVabFFQeURFcHRFTm9zdDZDcFBHUHdEdGIwaEV2SFI5QWM4SzFzcDJKWENuczFvTGNWU0M2TThOTTB3Q1hGMmVSczdyclo3OHE5WDQxTGo2SkdIVXZQbVZGb0xmeG5wOVg2dnhlQUNuM1BCREcyc0ltd3pKVmpNTHpVcUVtZy1qSQ?oc=5",
       "published": "2026-12-06T22:00:25.000Z"
-    },
-    {
-      "title": "Kevin Eastman",
-      "source": "IMDb",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMmw3M2Fla0JsY3NkaURYYVl2VWdRaXJ2TkFVNVZmOFFJMkVTdDc3MWF1RkI0X00wa05LMlNRSEtMRGRWT2YzUDNYMkh5bV9HTDU5TV83ek01aF9odWdVR0RoSzl6TGNIclk5TnpwaC1UQUdJSFBLdGNoU29qa2dvR21qUQ?oc=5",
-      "published": "2026-12-06T01:21:26.000Z"
     },
     {
       "title": "Franchise: Teenage Mutant Ninja Turtles (Hungary)",
@@ -31,25 +24,18 @@
       "published": "2026-12-05T15:00:00.000Z"
     },
     {
-      "title": "TEENY MUTANT NINJA TURTLES | Episode 17: A Turtley Christmas 🎄 | Full Episode | Nick Jr., Teenage Mutant Ninja Turtles and Rubble & Crew",
-      "source": "NickALive!",
-      "category": "Shows",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVFxS0M1YzVfYnBSbGdudFJPR19qbHRjUU03WC1CNmJhaVhHc05TMWVDdTRkNlo4azliVEtPTUlMYktpUHE5VlREWlVvTy1lY09sd3lZTzNSZjZNMk55dHZJdjY2SldrT0FEejZtVTVpaGVYcFZpRVdFZzBsMi1sbDJR?oc=5",
-      "published": "2026-12-05T09:36:00.000Z"
-    },
-    {
-      "title": "The Ninja Turtles Power Up with Robot Suits! 🤖 Tales of the TMNT | Teenage Mutant Ninja Turtles",
-      "source": "NickALive!",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnpTSlRhbXQ3X3h1UlZiSTU5QWxySU1YdTZGd1hBYmZKNm81bGVOTlNlWFJyN2RnTHB3UnpqMWkwQjlzVEo4cmpCNDV1REZKd0VBZWRRQW80dTZoa25UODl1YVp5ZGlOSldxVlVwVkJ6MThsVFhHaUhOZDJWVUtTVFlR?oc=5",
-      "published": "2026-12-05T09:15:00.000Z"
-    },
-    {
       "title": "Lost Teenage Mutant Ninja Turtles Episodes Will Finally Get Their Release (With A Comics Twist)",
       "source": "Comic Book Resources",
       "category": "Comics",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDgzM3ZjQ3lxdzkzeFVUMV8td1YyRjhaVVBIeUxJamxsOHNBRkxIZk5LMkpOMDVLUWNvUWVFeEcxUWJZVjN3TGhiT1BjRXNHLXJmaFMwUHdhV095aU9aSVpyLUdnVE94U0thbGhqU2tlUVoyUVJuZDVxZTV6RmhkSEFIcDNWbW82X3NZelNPczNHbFYzdnZFeUxCXzJNT2tGQmhza1FLMDdhUGV4dTRSQQ?oc=5",
       "published": "2026-12-05T02:00:12.000Z"
+    },
+    {
+      "title": "Kevin Eastman",
+      "source": "IMDb",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWEM4M21jMVRPYWlETVFhbXpzU3FMWFE4c3Y2V083ZXdtZDhlVl84SUhtVm94aFlTMTU3RXM5aElTOHhzNmJnaUNObmNwbWEzUzVmXzVVaVZxUGtRU0N1UzFqVXEwc3BZVnM0bUxFY0NoMXVwX0c3dVVsZ3VQbER6VTJR?oc=5",
+      "published": "2026-12-04T12:55:34.000Z"
     },
     {
       "title": "Idw unveils Kevin Eastman, Simon Bisley title - Comic-Con 2012",
@@ -99,6 +85,13 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IX1MzRWZhQWFwbGlNYzFGWE8tVlZxNVFPaVdUMXlPd3pJSXFGeVFQXzNDbVNBd1hWa0xLRjdkelkxbVByRG5TeXpDbGtBMXBIZ093U0V6LW91U2JySHRyZ3ZUQU43emZ1U2VvUVNGX18tZmc?oc=5",
       "published": "2026-11-30T23:22:40.000Z"
+    },
+    {
+      "title": "TMNT X MARVEL CROSSOVER | STOP MOTION BATTLE",
+      "source": "YouTube",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE42RXBPLTM3Yjk5czVBU0x4ZmkwMDdSbE9Fak9DQ3pQd2pPTDI1TFpXbUdsWTVKR19RdDBGYnhRVjgwQQ?oc=5",
+      "published": "2026-11-30T15:43:34.000Z"
     },
     {
       "title": "SpongeBob, Dora the Explorer, Marshall From 'PAW Patrol', the Teenage Mutant Ninja Turtles, Jimmy Neutron and More Delight Crowds at the 100th Macy’s Thanksgiving Day Parade",
@@ -199,11 +192,11 @@
       "published": "2026-10-30T07:00:00.000Z"
     },
     {
-      "title": "New Hardcore TMNT Release Announced, Unmissable For 90s Kids",
-      "source": "ScreenRant",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UTm9SMDFXWEZWbnA5Vkk2M0dnbUxfQVJ4SXpBSS1val94dW96RkdZWklxdGQtanBnWlFUSDk5cC1qcXdrU0E1aEJfSmJqVUtJd3lkMUlRRm8?oc=5",
-      "published": "2026-10-19T07:00:00.000Z"
+      "title": "Certified by CGC x JSA, Signed TMNT #1 Leads Hake's Sale with $192,000 Result",
+      "source": "cgcgrading.com",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYzU5dm12SUVwWGh2ZGlYNUVBRm91ZVRuTDJnbkZhRmpYUDItUVBQaVlrcWpPVWtyT1Y5bkNTZEZmQXdYX0hQNmo5UGZpaXJIbTFjYVM1N19vdTNsYm9JNWNFOVdjMl90Ynl0TElNOXRtZ2NkUTRueWVLbkJBRnFRYkMwM0Ftc3RNQkNoNXRKNExBRUhqNjNSMXFUbXhmZw?oc=5",
+      "published": "2026-10-26T07:00:00.000Z"
     },
     {
       "title": "It's the End of an Era for the Teenage Mutant Ninja Turtles as We Say Goodbye to Their Saturday Morning Adventures",
@@ -414,6 +407,13 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6ZXhPV19xYkJzYXdUZmhCVjM4RTlqY1J4Y1NGT0VLM28xZnhqYjFNUktwTVhYVUwzV0NHNTB0MElrbzhOQmlpV0kyYXRaaWNEa3JpSFA0dnhZR29SV3E5M2o1X1dJMjV2aFQwMXpwamw1czFhZnRWcnRCMUE?oc=5",
       "published": "2026-08-01T07:00:00.000Z"
+    },
+    {
+      "title": "TEENAGE MUTANT NINJA TURTLES PACK IS AVAILABLE NOW",
+      "source": "SEGA",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTJ2RjZUVFNDc0JrM0pQRGdVY1U4S0xJSjRkWlFkc2xXYzBoRGpoLVNZaXNrLW10bkliY19HRUJReXZCcC05UU1GNFFiMzFYWG5lekxkUEdKeHRnXy1Dc0J6Nld1RE1qek1KMm9OQjFDUkFwSGFlcm5ndW5TY091QVVB?oc=5",
+      "published": "2026-07-28T07:00:00.000Z"
     },
     {
       "title": "TMNT and Deadpool Get Awesome 1/6th Scale Figures From Mondo | Comic Con 2026 | IGN",
