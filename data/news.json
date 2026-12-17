@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:32:25.287Z",
+  "updated": "2026-12-17T09:58:34.308Z",
   "sample": false,
   "items": [
     {
@@ -17,6 +17,13 @@
       "published": "2026-12-16T16:13:30.000Z"
     },
     {
+      "title": "Kevin Eastman",
+      "source": "IMDb",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQzlYdnVPQlN3aGdZdm4yaUpUMGNMZXVPaGRvaTJhVHVxb2loNU1vX0FyMGpmYjRBQnA5UVJZYVlObk5vQlJQby1PdHZCT0pKUUxJTHBiMWN3OWkxR2dNb1c0aFFvczFnYi1mZThORVRoV3RxcXpXYndjN2tySmVYcXhPMnVaZw?oc=5",
+      "published": "2026-12-16T14:18:50.000Z"
+    },
+    {
       "title": "Paramount’s Canceled Teenage Mutant Ninja Turtles Series Gets Second Chance Ahead Of Mutant Mayhem 2 With New Comic",
       "source": "ScreenRant",
       "category": "Comics",
@@ -31,13 +38,6 @@
       "published": "2026-12-16T02:00:12.000Z"
     },
     {
-      "title": "What's New in Home Video & Pop Culture - December 15, 2026 - Avatar, A.I., The Terminal List, Yellowjackets, TMNT, & More!",
-      "source": "Comic Watch",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVTc3SENhQTRrV3N0NVNzajVBbGFqYTkxTmtFVVR2d0ViZlNkZkRFNjRqT1c4LTRLVTRwUUtmUjRlbjFxR1NvdE5HSzRhOUVxRm1neHpHdlhBcEpuQ0d0bmxPMldfRWxwTDExbGlOZE9sNi1iNmVoSDFrOEhSejNDaWhSLTFydlFsV3VpWUpxU1dyREhVWXhHRFZhYUxGVjdqdUhLaUVmUmIzWHpvYVFzZzdWcGZwak92TG92d0hKMDhoWDR3dTdCZ0d4UVhWOHA1a0E?oc=5",
-      "published": "2026-12-15T16:00:05.000Z"
-    },
-    {
       "title": "TMNT Tuesday #87: Three exclusive previews, including first-ever ‘TMNT: The First Ronin’ interior art!",
       "source": "AIPT",
       "category": "News",
@@ -50,13 +50,6 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORENITGdDSVNiVnVoVzkyckhfbDFKd1dlV1BlTUp4d3IyMkJ5WUlQMGJiNnkzUHM3RzJXZDRNZ05uRDA1OHlCWkdfbWd2UUpEWjhtendfODlhLU9HX01ZblEyWEYwZzUxNmhuOG5OdFNhRXB1UDRzbGN2cHBFaVdIdmY0aEVxQTBfUk1RelZoTTgta1IzWFhHeGpEcWxQRGc?oc=5",
       "published": "2026-12-15T12:59:00.000Z"
-    },
-    {
-      "title": "OddBalls Unveils 'SpongeBob' and 'Teenage Mutant Ninja Turtles' Collaborations",
-      "source": "NickALive!",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzA2dEJGdHRka18yb0RZZ3dRM3JUMklBajJIOEVRY3VSSjF5Tjh2cV80amRBaEthaUlqemFXNlFVVVZnbFl3bEh5R2lZOWE1QVlESS11eHlvRmYzX3ZOczhENmF5TUJTd3NWc1lmeXVLbDVjUFZpazlwbENQRFNaNWhZTQ?oc=5",
-      "published": "2026-12-15T03:31:00.000Z"
     },
     {
       "title": "GTA 6 TMNT easter egg location",
@@ -80,6 +73,13 @@
       "published": "2026-12-13T20:56:05.000Z"
     },
     {
+      "title": "Teenage Mutant Ninja Turtles Take Over Asphalt Legends",
+      "source": "Bleeding Cool News",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQS1MTkVzdkF3bHV4SUNuWXJTcWVOVUVCTlBIaURRWW1JV0hQR1lPZFNrNWZFTDg2UUpEXzg3eTVFQmh4ZXN0Z0gxVm5lTklIY2M1a3piZjVHa3k1NjlmZTZzU1JhVE5Vdmt1NWMyOGdoeUF3MjExbkEwUzBiMzd0QXZsdnBoZldsb1dUVEE3UQ?oc=5",
+      "published": "2026-12-13T18:13:09.000Z"
+    },
+    {
       "title": "Franchise: Teenage Mutant Ninja Turtles (Slovenia)",
       "source": "Box Office Mojo",
       "category": "News",
@@ -92,13 +92,6 @@
       "category": "Games",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUxDdFo0OVlHYmRIVldRVmxmUlBmVm5fSmdMdjlwbFJZeTJmamIzYkI0aHF1YXU4eWNReVlnQ0ZkYkFpczNQbUk0aEI0X3RaNmg2V09yMms5UG5zUC1jckgyaVBDLWFidzhIdU1NSnRKa0VtTXVnd1BxazI2TUJ3MmNfbFZ2alFneC0wSmdWcFZqU3Vo?oc=5",
       "published": "2026-12-11T06:44:33.000Z"
-    },
-    {
-      "title": "Gaming Gets Festive: Baby Shark, TMNT, Nintendo, and More Beloved Characters Offer New Adventures for Players",
-      "source": "The Toy Book",
-      "category": "Games",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vc2VwNXFfTk1HaFBCaTNyT01VcnRza2g3cDlXelB3SXl5WThPd3NibGh4WDNmeTVsdmtPNmZpQlBqdmQ5V1hqTUl5eTE2QmhzaFZ4NDdWUQ?oc=5",
-      "published": "2026-12-10T15:39:49.000Z"
     },
     {
       "title": "Long Beach Comic Con 2026 Opens With Pokémon, Power Rangers and Tmnt Reunion",
@@ -176,6 +169,13 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Xd3JXMGdCSHJKa3ozeUQzckZwNlJDalBfNURNTjZlRGgybXcySkZocTZwNkpPTGoxQU1OcEYzZXpHTnNPTDB3MEg3NEF5S0VTTWs0YXBycVRhMDNnZlJDT2VLdW9Zbmc?oc=5",
       "published": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Naruto Joins Teenage Mutant Ninja Turtles For A Massive Comic Book Collaboration",
+      "source": "Comic Book Resources",
+      "category": "Comics",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0za3Nsd09wTmVLOEFoQ1Z1bUU5MXhOd3ExS2FCQlRhS0hEN21GNEw5YnpiUGNLd0ktYU5TUDVhNVdRQ29reS1jbmtjek1fS2NFXzdZRG82QVVSdFVVbU5jWmxPNTFsb2wyX1Q2ekFyWTNUZVNWOWUyRzROaF8xS2s?oc=5",
+      "published": "2026-11-15T08:00:00.000Z"
     },
     {
       "title": "TMNT’s New Story Is About To Give The Turtles The Worst Night Of Their Lives (Exclusive)",
@@ -276,6 +276,13 @@
       "published": "2026-10-10T13:00:35.000Z"
     },
     {
+      "title": "NYCC 2026: Sarah Myer talks ‘TMNT: Saturday Morning Adventures’ finale, favorite Turtles, and what's next",
+      "source": "AIPT",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3c3hnMXZKbkhCU0YxelBPMVJPbDE4dHAwNV9oVkZvVGs3UVdWUDlHMXJHRUpTTngzdGxNNHdUMkRjU09lc0lZekFpaHoxZmU3NzNtVnVJT2ZXbndFcG1qN3NoU2ZDYXA1MHRtMEVkNEJaRU0?oc=5",
+      "published": "2026-10-10T07:00:00.000Z"
+    },
+    {
       "title": "NYCC: Stan Sakai And Soo Lee Create TMNT: The First Ronin",
       "source": "Bleeding Cool News",
       "category": "Events",
@@ -311,6 +318,13 @@
       "published": "2026-10-08T07:00:00.000Z"
     },
     {
+      "title": "NYCC 2026: Andrew Joustra talks the past, present, and future of 'Tales of the Teenage Mutant Ninja Turtles'",
+      "source": "AIPT",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGZfV3Z1Z0FhVERrQ2xHRm1Qbm1JNUFSUXJFZmVCdUZwQjEzTTR0Vi1zUXhIMl9RUERzV2tVUzhkOV9HLWgzRms5LTd5WkVTeU0wRVVJNmptWmdvZUQ0STdCenByVUgxNEFwb0owbWFicU9taFR4eGlpc0NKajh4U3dXSkloTE5YdDNWQXpRUG5QdnVFRlZhRUpNdkluQndBOWItX1BXTDhPOGc?oc=5",
+      "published": "2026-10-08T07:00:00.000Z"
+    },
+    {
       "title": "NYCC: TMNT: Splintered Fate Opens a Bodega Pop-Up Experience",
       "source": "Bleeding Cool News",
       "category": "Events",
@@ -323,6 +337,13 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjA2NEhyOFZtWkd3Ry1SWnQzRU15dnZlSVVCbTQ1TTBPUnRiT0R2VVJxZzlya3FmVHhqQmtPZDRFdUlKRnFfeHRJbkxLa1pIRUJjTE1iczZSVWJ4R0VNRDlzYjRtNHRqUktpOG16ZVRqTUU1WkhXRGlqZ0hQUktwUlFROUQtRHc0WU1sY2h2ZG9oNko4dnc?oc=5",
       "published": "2026-10-08T07:00:00.000Z"
+    },
+    {
+      "title": "IDW Goes Dark in 2027 with horror takes on TMNT, Sonic, Godzilla and more",
+      "source": "AIPT",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYZXFwV0pQVVJFcUg5YXJDeDBzb1pKbzN1NkhlbVpBWklMUjdwSUJPcjduWlotZFdpV1EzRm55RS1FY1Y4ck5QQmZEeU5iQjc3MldITGdEVzVUcWVrRUtiTGlBOA?oc=5",
+      "published": "2026-10-06T07:00:00.000Z"
     },
     {
       "title": "NYCC: Paramount’s TMNT-Themed Events Are Taking Over NYC",
@@ -374,6 +395,13 @@
       "published": "2026-09-30T07:00:00.000Z"
     },
     {
+      "title": "IDW teases two major reveals for NYCC 2026 panel, reveals full signing schedule",
+      "source": "AIPT",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tc0FBNHNBREZTTlF6ek5QZ3ZXdjYtZG5XT1hvc1ZiWW5aUnpvc3FTRl93SnFUcGdXYjlDUUVtSHktS1M4Q0tJTGM2ckVsNTAwQXp1U1FuR3Zjcmt6NWdNZHozcUM0ZU9OQ0ZjWEhHYw?oc=5",
+      "published": "2026-09-30T07:00:00.000Z"
+    },
+    {
       "title": "Comic Book Club Meeting: \"The Teenage Mutant Ninja Turtles -- Pop Culture on the Half Shell!\"",
       "source": "Tompkins Weekly",
       "category": "Events",
@@ -393,34 +421,6 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tWE8yNDNyRDNjMnFyVGhvb0VnREZlSi1KZ1RJbm9vV3ZOdm9NU3VxSDhpeW52dUVnMFg0Y2tUYWdWZkFIQ0NCMlZ3NUFTcGFfUkhrNzR4UXpTRTJxU2JPRGxEcVpDbHVzMU1PUUk0TlQ4LXdOSFNtX0dn?oc=5",
       "published": "2026-09-25T07:00:00.000Z"
-    },
-    {
-      "title": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Review",
-      "source": "With Ashley And Company",
-      "category": "Games",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHZnbnZDMldRbWxyR214ZWp6bmpCY241RTk0NHU4UDlNdTVudmxQMUt5NHZrZGRMeTN1X09EV1hMcEdlNHY2dENrZ3AxZ2xnQ3hXTlVNSUFFTXByN25zSzd6Q0h6OEpsM0puSDJveU13ZGhSVVc2VzIxdVV3czU3bmgtT2Z0OXBKUloyRGg3dVo0b0pGZXp0Wlh3NG5xVVBXMGc4YUVSaw?oc=5",
-      "published": "2026-09-19T07:00:00.000Z"
-    },
-    {
-      "title": "NH Marine lends gear used at ground zero to Woodman Museum i...",
-      "source": "New Hampshire Union Leader",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3ViUEN0UUVYNUZfUFAzeUh1VGlGeVhmTGUxT0FkaWlGWlNNZDNST3R0NC11WmJ3Y3NBOXNCb1NaUGFJMVZzUEZCaXMzOV9ieGlTUVBzRDU3STJma3N5b2FGemtYSDFUNmlpRUNUeEN5cWgtdGVzT2hLalB0UjU4SXBET1MwdEp1LTlmT04zWGVUYzZVc1ZpTDdLT0RheEoxamtnMDJoNUNNMWxJTU42QWZuSWlzV010VGRRV3NOTVZielJFRWxZTnl5SQ?oc=5",
-      "published": "2026-09-10T07:00:00.000Z"
-    },
-    {
-      "title": "Nickelodeon’s Teenage Mutant Ninja Turtles Return With New Series Today",
-      "source": "ScreenRant",
-      "category": "Shows",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkZfTkhqLUJMc3YwQjB0UzRMNEtNSktCaE96RjYtNjdUYTZxcVo5RzBGMjdkdXJYVWU5dFhOaXRudXRYV1dFMFd6LVZfQ2dpOFFuOUhWRC1teVdLMVhiMG1TN3Y3QkxjRVNrSEo2UU13a0w4cHU2bEE2NnhiTlRWR1RKMU1tWlVuV2c?oc=5",
-      "published": "2026-09-09T07:00:00.000Z"
-    },
-    {
-      "title": "Teenage Mutant Ninja Turtles Pizzeria is better at '90s nostalgia than pizza - Review - Los Angeles",
-      "source": "The Infatuation",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE41V3pVTk9MeHF5QlNLR1lUQl9TXzg4cTJscy1Pd3lzYWtXRmZYUGdpcXdtM3ZIWER3czA3ZHpUQnVZdDBnZzdjcHQwUVExaUNMOXhyaFA1RWgxV1dEZURoUHlFUFpER0ZZd3M0MDdQWEpJQXZPVVNzckpvdy1pU19EbWRrU0ZiNi0yZGFrRFY3dw?oc=5",
-      "published": "2026-09-08T07:00:00.000Z"
     }
   ]
 }
