@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:13:56.476Z",
+  "updated": "2026-12-17T02:32:25.287Z",
   "sample": false,
   "items": [
     {
@@ -17,14 +17,7 @@
       "published": "2026-12-16T16:13:30.000Z"
     },
     {
-      "title": "Kevin Eastman",
-      "source": "IMDb",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQzlYdnVPQlN3aGdZdm4yaUpUMGNMZXVPaGRvaTJhVHVxb2loNU1vX0FyMGpmYjRBQnA5UVJZYVlObk5vQlJQby1PdHZCT0pKUUxJTHBiMWN3OWkxR2dNb1c0aFFvczFnYi1mZThORVRoV3RxcXpXYndjN2tySmVYcXhPMnVaZw?oc=5",
-      "published": "2026-12-16T14:18:50.000Z"
-    },
-    {
-      "title": "Paramount’s Canceled Teenage Mutant Ninja Series Gets Second Chance Ahead Of Mutant Mayhem 2 With New Comic",
+      "title": "Paramount’s Canceled Teenage Mutant Ninja Turtles Series Gets Second Chance Ahead Of Mutant Mayhem 2 With New Comic",
       "source": "ScreenRant",
       "category": "Comics",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0lfT0ZkZFE0eFJmdS1oaFNNRFlsUjVvQ0N2YmNnc1gwQ2lCYWJfREw5RVZRN2FDaDVvcnpOWE5RQ3dYdWEwamNsbGtGVkUzWlo4VUFsZ0cxb2ZJUjR5RVNEU0hvQW5hdDFGT0JJUmxjNWJKWWJiZncwT3JySERlQ1NyS3o?oc=5",
@@ -64,6 +57,13 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzA2dEJGdHRka18yb0RZZ3dRM3JUMklBajJIOEVRY3VSSjF5Tjh2cV80amRBaEthaUlqemFXNlFVVVZnbFl3bEh5R2lZOWE1QVlESS11eHlvRmYzX3ZOczhENmF5TUJTd3NWc1lmeXVLbDVjUFZpazlwbENQRFNaNWhZTQ?oc=5",
       "published": "2026-12-15T03:31:00.000Z"
+    },
+    {
+      "title": "GTA 6 TMNT easter egg location",
+      "source": "Eurogamer.net",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aYTRDTGd4VXBWbUxTbXV1bDdhMUtRQ2IxZnd6c09TdVlxc0pKaDhPYk5nSHJ6cGZvRzlJMXAxLTVkSUxtLURPRHRZZVc4bFRfSE11UEwwbFVWbjNoX01iRy1YaUcwTkk?oc=5",
+      "published": "2026-12-14T16:37:30.000Z"
     },
     {
       "title": "3 Years Later, TMNT Unveils Michelangelo’s Official Mutant Mayhem Last Ronin Design",
@@ -150,13 +150,6 @@
       "published": "2026-11-26T08:00:00.000Z"
     },
     {
-      "title": "TMNT Prequel With a Historical Twist Finally Gets a Plot Summary",
-      "source": "Comic Book Resources",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3ItUmtaamlCcms1R01LTktGR0dYRUphMlp1NEpGSTZJTGROZV9yV0MyNEVzOTRaRnRFZ0lDVXFsblV3NExuTElsMkNHZTRtMno2aUNCM1R5Sm1UN25ZMFNZUTVYeEJTVTQ5VzdrVFBMWmwwSzJmdnRoNzlXeHVpeDU3dmdtYlFBTEQ5NVFwVU8yQQ?oc=5",
-      "published": "2026-11-25T08:00:00.000Z"
-    },
-    {
       "title": "How to Find GTA 6 TMNT Easter Egg – Teenage Mutant Ninja Turtles Location",
       "source": "VICE",
       "category": "News",
@@ -164,11 +157,11 @@
       "published": "2026-11-25T08:00:00.000Z"
     },
     {
-      "title": "'GTA VI' Players Discover a 'Teenage Mutant Ninja Turtles' Easter Egg",
-      "source": "Complex",
+      "title": "TMNT Prequel With a Historical Twist Finally Gets a Plot Summary",
+      "source": "Comic Book Resources",
       "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXdEalhnRk5kWTdFNHpTLVpCY25VbktvUVhtX19jb01acHBpSVk2M0x2Smd1SWk1V3FuY3J4TkI0VHZqZkFLd0prRUc0bkZfSjB6cWZPRTU5MGthYkUwaVBoUEtoLVpybnFMcmI0M090bU9udUdlNVF5S1daWGVuUVlKUnNyY25nS3pWeVRCdWtqaFFkV1JIVHU2TQ?oc=5",
-      "published": "2026-11-24T08:00:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3ItUmtaamlCcms1R01LTktGR0dYRUphMlp1NEpGSTZJTGROZV9yV0MyNEVzOTRaRnRFZ0lDVXFsblV3NExuTElsMkNHZTRtMno2aUNCM1R5Sm1UN25ZMFNZUTVYeEJTVTQ5VzdrVFBMWmwwSzJmdnRoNzlXeHVpeDU3dmdtYlFBTEQ5NVFwVU8yQQ?oc=5",
+      "published": "2026-11-25T08:00:00.000Z"
     },
     {
       "title": "‘Teenage Mutant Ninja Turtles’ #25 hits the ground running",
@@ -211,6 +204,13 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTBicmFMX25sSkJOTk9TY0pjbURSMmVfZzNmUkp3RGVUUHBvaHl2bHg1a0t0OFVmYVIwOGdKd1B5eUxWRmNla2lRVWZoRzhOWTA1bk9kQWwyd1N5UC0xQUxRSkxleC0yZVdfb1ZTX1ZPTTlqTjdQRFY0aVc1WUFIVG5XNjc?oc=5",
       "published": "2026-11-11T08:00:00.000Z"
+    },
+    {
+      "title": "Kourtney Kardashian Shares Glimpse of Son Rocky’s Epic Teenage Mutant Ninja Turtles -Themed 3rd Birthday Party",
+      "source": "People.com",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcWJyTXJHckNKMHVMb3VFcUtpNE5xS0ZCcGd4NTA4Y0JGWUgwVGxqa19jTXVVeXBabUt4ZnVhcWVxVlZMbWw4dDgtOGFOMDlBNVFWQlgwd01tN0VoUkVCdktacEJUQVFJVlhYTy1yaDk0YWRDeTJyTG5ONVVsWWVneDVpYUlmRUpUekVuY0E3enNSY2V6bVFJSTZfOGJ0OHI3VHV3WXZ4WHNEQ1kxTGdBaHVFSXFtWmFaaF9TcEFoX2pmUQ?oc=5",
+      "published": "2026-11-09T08:00:00.000Z"
     },
     {
       "title": "How Every Teenage Mutant Ninja Turtle Officially Dies In TMNT: The Last Ronin",
@@ -276,13 +276,6 @@
       "published": "2026-10-10T13:00:35.000Z"
     },
     {
-      "title": "NYCC 2026: Sarah Myer talks ‘TMNT: Saturday Morning Adventures’ finale, favorite Turtles, and what's next",
-      "source": "AIPT",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3c3hnMXZKbkhCU0YxelBPMVJPbDE4dHAwNV9oVkZvVGs3UVdWUDlHMXJHRUpTTngzdGxNNHdUMkRjU09lc0lZekFpaHoxZmU3NzNtVnVJT2ZXbndFcG1qN3NoU2ZDYXA1MHRtMEVkNEJaRU0?oc=5",
-      "published": "2026-10-10T07:00:00.000Z"
-    },
-    {
       "title": "NYCC: Stan Sakai And Soo Lee Create TMNT: The First Ronin",
       "source": "Bleeding Cool News",
       "category": "Events",
@@ -318,13 +311,6 @@
       "published": "2026-10-08T07:00:00.000Z"
     },
     {
-      "title": "NYCC 2026: Andrew Joustra talks the past, present, and future of 'Tales of the Teenage Mutant Ninja Turtles'",
-      "source": "AIPT",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGZfV3Z1Z0FhVERrQ2xHRm1Qbm1JNUFSUXJFZmVCdUZwQjEzTTR0Vi1zUXhIMl9RUERzV2tVUzhkOV9HLWgzRms5LTd5WkVTeU0wRVVJNmptWmdvZUQ0STdCenByVUgxNEFwb0owbWFicU9taFR4eGlpc0NKajh4U3dXSkloTE5YdDNWQXpRUG5QdnVFRlZhRUpNdkluQndBOWItX1BXTDhPOGc?oc=5",
-      "published": "2026-10-08T07:00:00.000Z"
-    },
-    {
       "title": "NYCC: TMNT: Splintered Fate Opens a Bodega Pop-Up Experience",
       "source": "Bleeding Cool News",
       "category": "Events",
@@ -337,13 +323,6 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjA2NEhyOFZtWkd3Ry1SWnQzRU15dnZlSVVCbTQ1TTBPUnRiT0R2VVJxZzlya3FmVHhqQmtPZDRFdUlKRnFfeHRJbkxLa1pIRUJjTE1iczZSVWJ4R0VNRDlzYjRtNHRqUktpOG16ZVRqTUU1WkhXRGlqZ0hQUktwUlFROUQtRHc0WU1sY2h2ZG9oNko4dnc?oc=5",
       "published": "2026-10-08T07:00:00.000Z"
-    },
-    {
-      "title": "IDW Goes Dark in 2027 with horror takes on TMNT, Sonic, Godzilla and more",
-      "source": "AIPT",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYZXFwV0pQVVJFcUg5YXJDeDBzb1pKbzN1NkhlbVpBWklMUjdwSUJPcjduWlotZFdpV1EzRm55RS1FY1Y4ck5QQmZEeU5iQjc3MldITGdEVzVUcWVrRUtiTGlBOA?oc=5",
-      "published": "2026-10-06T07:00:00.000Z"
     },
     {
       "title": "NYCC: Paramount’s TMNT-Themed Events Are Taking Over NYC",
@@ -395,13 +374,6 @@
       "published": "2026-09-30T07:00:00.000Z"
     },
     {
-      "title": "IDW teases two major reveals for NYCC 2026 panel, reveals full signing schedule",
-      "source": "AIPT",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tc0FBNHNBREZTTlF6ek5QZ3ZXdjYtZG5XT1hvc1ZiWW5aUnpvc3FTRl93SnFUcGdXYjlDUUVtSHktS1M4Q0tJTGM2ckVsNTAwQXp1U1FuR3Zjcmt6NWdNZHozcUM0ZU9OQ0ZjWEhHYw?oc=5",
-      "published": "2026-09-30T07:00:00.000Z"
-    },
-    {
       "title": "Comic Book Club Meeting: \"The Teenage Mutant Ninja Turtles -- Pop Culture on the Half Shell!\"",
       "source": "Tompkins Weekly",
       "category": "Events",
@@ -421,6 +393,34 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tWE8yNDNyRDNjMnFyVGhvb0VnREZlSi1KZ1RJbm9vV3ZOdm9NU3VxSDhpeW52dUVnMFg0Y2tUYWdWZkFIQ0NCMlZ3NUFTcGFfUkhrNzR4UXpTRTJxU2JPRGxEcVpDbHVzMU1PUUk0TlQ4LXdOSFNtX0dn?oc=5",
       "published": "2026-09-25T07:00:00.000Z"
+    },
+    {
+      "title": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants Review",
+      "source": "With Ashley And Company",
+      "category": "Games",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUHZnbnZDMldRbWxyR214ZWp6bmpCY241RTk0NHU4UDlNdTVudmxQMUt5NHZrZGRMeTN1X09EV1hMcEdlNHY2dENrZ3AxZ2xnQ3hXTlVNSUFFTXByN25zSzd6Q0h6OEpsM0puSDJveU13ZGhSVVc2VzIxdVV3czU3bmgtT2Z0OXBKUloyRGg3dVo0b0pGZXp0Wlh3NG5xVVBXMGc4YUVSaw?oc=5",
+      "published": "2026-09-19T07:00:00.000Z"
+    },
+    {
+      "title": "NH Marine lends gear used at ground zero to Woodman Museum i...",
+      "source": "New Hampshire Union Leader",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3ViUEN0UUVYNUZfUFAzeUh1VGlGeVhmTGUxT0FkaWlGWlNNZDNST3R0NC11WmJ3Y3NBOXNCb1NaUGFJMVZzUEZCaXMzOV9ieGlTUVBzRDU3STJma3N5b2FGemtYSDFUNmlpRUNUeEN5cWgtdGVzT2hLalB0UjU4SXBET1MwdEp1LTlmT04zWGVUYzZVc1ZpTDdLT0RheEoxamtnMDJoNUNNMWxJTU42QWZuSWlzV010VGRRV3NOTVZielJFRWxZTnl5SQ?oc=5",
+      "published": "2026-09-10T07:00:00.000Z"
+    },
+    {
+      "title": "Nickelodeon’s Teenage Mutant Ninja Turtles Return With New Series Today",
+      "source": "ScreenRant",
+      "category": "Shows",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkZfTkhqLUJMc3YwQjB0UzRMNEtNSktCaE96RjYtNjdUYTZxcVo5RzBGMjdkdXJYVWU5dFhOaXRudXRYV1dFMFd6LVZfQ2dpOFFuOUhWRC1teVdLMVhiMG1TN3Y3QkxjRVNrSEo2UU13a0w4cHU2bEE2NnhiTlRWR1RKMU1tWlVuV2c?oc=5",
+      "published": "2026-09-09T07:00:00.000Z"
+    },
+    {
+      "title": "Teenage Mutant Ninja Turtles Pizzeria is better at '90s nostalgia than pizza - Review - Los Angeles",
+      "source": "The Infatuation",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE41V3pVTk9MeHF5QlNLR1lUQl9TXzg4cTJscy1Pd3lzYWtXRmZYUGdpcXdtM3ZIWER3czA3ZHpUQnVZdDBnZzdjcHQwUVExaUNMOXhyaFA1RWgxV1dEZURoUHlFUFpER0ZZd3M0MDdQWEpJQXZPVVNzckpvdy1pU19EbWRrU0ZiNi0yZGFrRFY3dw?oc=5",
+      "published": "2026-09-08T07:00:00.000Z"
     }
   ]
 }
