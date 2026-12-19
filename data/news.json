@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:30:02.226Z",
+  "updated": "2026-12-19T22:14:41.321Z",
   "sample": false,
   "items": [
     {
@@ -85,13 +85,6 @@
       "category": "Shows",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Cc0FUYTA5TFNUOWhnMXNXM29BLUV0WHhjbmdBUTQtQUxUWWgxWmF6QXkxcFJwX05PalR3VnoyQkoyOG1Sbk9Oc3VnUldZSHlwUElSUmpMaGhsczN6R1ZhUTJBalVlbWtYbHNBVA?oc=5",
       "published": "2026-12-17T18:47:22.000Z"
-    },
-    {
-      "title": "TMNT x G.I. JOE Figures: Playmates Toys Brings Us Real Reptilian Heroes",
-      "source": "Nerdist",
-      "category": "Toys",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWZsaHJvMWFwTG5HOHNPN0pmaVlRUHhaYnUwNnl3UmtjTW4xQ2RYMXhrOU5EaU03VVEtNG1SMDRiYXVWNFp5RVNDWldMUUEwX3J4cHFQcE9MeGtXVjBIS1FWVFhpY0RELTBqeEF3Y0NmVGM1Zk9rOXg0R19XZzNxTFpYTU16RElkX0NyUzBpZGlUTGJmSXFVajl5YlVrZHlEU092Mg?oc=5",
-      "published": "2026-12-17T18:30:00.000Z"
     },
     {
       "title": "TEENAGE MUTANT NINJA TURTLES’ April O’Neil Lands Solo Comic Series (Exclusive)",
@@ -312,7 +305,7 @@
     },
     {
       "title": "Certified by CGC x JSA, Signed TMNT #1 Leads Hake's Sale with $192,000 Result",
-      "source": "www.cgcgrading.com",
+      "source": "cgcgrading.com",
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYzU5dm12SUVwWGh2ZGlYNUVBRm91ZVRuTDJnbkZhRmpYUDItUVBQaVlrcWpPVWtyT1Y5bkNTZEZmQXdYX0hQNmo5UGZpaXJIbTFjYVM1N19vdTNsYm9JNWNFOVdjMl90Ynl0TElNOXRtZ2NkUTRueWVLbkJBRnFRYkMwM0Ftc3RNQkNoNXRKNExBRUhqNjNSMXFUbXhmZw?oc=5",
       "published": "2026-10-26T07:00:00.000Z"
@@ -420,6 +413,13 @@
       "source": "Fangoria",
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ublNiNVpFdnZyd0pvci0wU0VDQmFRMmhZQXBGcjZkeW93cjVZWTNmUFFoUGxjbTYzaUF3NmxhbUxwMzNackJ5SXdBQ1NCbDI1eDc1VmtjZTZIaHJXV2tLYU1YTERuelV1T2ZMQw?oc=5",
+      "published": "2026-10-05T07:00:00.000Z"
+    },
+    {
+      "title": "NYCC: Paramount’s TMNT-Themed Events Are Taking Over NYC",
+      "source": "The Pop Insider",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UVFVENElpWDczQ2NlUkg1czVIaGVueUZtblJKUjFXMEVsdVhYVzYtVS1vSGl0QzFrNmpnVmF3MzZhaEFTYk02ZFg4TW9tQXhXNVF1WkNLTncyUWpY?oc=5",
       "published": "2026-10-05T07:00:00.000Z"
     }
   ]
