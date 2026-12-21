@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-21T09:09:56.311Z",
+  "updated": "2026-12-21T19:06:39.457Z",
   "sample": false,
   "items": [
+    {
+      "title": "‘Teenage Mutant Ninja Turtles’ Officially Confirms Its Next Franchise Expansion",
+      "source": "Collider",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWlnTlJmdUwzS1lIV054T1NEM000TzNiZlgtVmJHM2J0T09hWXBjSDlNZEJSNF9IbUhRdS1RRHo5Tmh0YW02cGlIR1VhR2NGbjJzMktLVTE3NkhOMVlwLWp3QWlnMU1WczdkcGhobGxKY1JKWlMxZEdXQUVneERYdjBGT3BDWmRkUW5EM0tDQUZYREJs?oc=5",
+      "published": "2026-12-21T10:30:12.000Z"
+    },
     {
       "title": "Grab A Pizza Slice Of Nostalgia With The Teenage Mutant Ninja Turtles Slice Shop In Melbourne",
       "source": "Scenestr",
@@ -50,6 +57,13 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTDlWT2xveXR5bnk3c2NDTXhNQURfMG9KY1ZVc0FqTG9nX3VuUTBsNzZmRTJSSWtWNHVjLU9Gc0h1WlZjN3FUZXJEaEZFcmZOVzVJNUZzeUNLVHdJRkJYN1hCNlhFOTdaQ2F2S2pxam5KLVRBSVFXUHRCUEVnTHc0QUd3S1VtZUI2c1VoOG15Q1NfVkFjZGZSQ3RIcXJtaGtSVFg1TnZTaW1aS3R1VEdQU0p3?oc=5",
       "published": "2026-12-18T23:45:51.000Z"
+    },
+    {
+      "title": "The Big Bang Theory Creator Wrote One Of The '90s Most Radical Theme Songs",
+      "source": "TVLine",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVN5TlZxU0RMbExwMjNLU043Rnphb0phOXgxa0JOcEY3WEJMVzUxXzBZZDNONzR1T2diMXZyYkJ3NVZmeVNSUVdkb3BBMkRScUN4VFZSQ3NiZ3VuU1ZoaElZaVlubTdYaFN3aXpYbEp0YnFQWG9nS1dNbXh5dlgwTmN4RUl1OTN0UEl6RkU3U1lqU2J2TW16RE11OTdTbGpTZEpZa2FSLU5hMzZvcTdPajJJVTF2anM?oc=5",
+      "published": "2026-12-18T17:22:00.000Z"
     },
     {
       "title": "April O'Neil Gets 'TMNT' Series",
@@ -108,13 +122,6 @@
       "published": "2026-12-17T16:41:24.000Z"
     },
     {
-      "title": "MTG Designer Reveals Compatibility Issues With Infamous 2026 Set",
-      "source": "MTG Rocks",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GdG1iTXVxWTBQQkJjR29iX3lhSXVBYjltY2xraGJOOUNvTGZNX0tCYmVfWGkwWS1uZFo2Mmd6XzhrWjN3Mk9IVHJ1V1BobzVmcDJDME9JUWhPNjcxdUVV?oc=5",
-      "published": "2026-12-16T16:13:30.000Z"
-    },
-    {
       "title": "TMNT Finally Reveals Michelangelo’s Official Mutant Mayhem Last Ronin Design 3 Years Later",
       "source": "Comic Book Resources",
       "category": "News",
@@ -127,13 +134,6 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aYTRDTGd4VXBWbUxTbXV1bDdhMUtRQ2IxZnd6c09TdVlxc0pKaDhPYk5nSHJ6cGZvRzlJMXAxLTVkSUxtLURPRHRZZVc4bFRfSE11UEwwbFVWbjNoX01iRy1YaUcwTkk?oc=5",
       "published": "2026-12-14T16:37:30.000Z"
-    },
-    {
-      "title": "SCOOP: Stephanie Williams On TMNT's April O'Neil From IDW In 2027",
-      "source": "Bleeding Cool News",
-      "category": "Comics",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUlraGdNQzkycUZnZHZZcmlfMGJjSnNsNW9wMWZQTmlzTnFRZkRUMjlIR2ZkSlR5UE1xdlVVN1UzSTBuUzVPcERyR1dqZUxmcHk2RUVZRjBVeFNZS2pEazhpLW41OUdhUU5xMmJZXzUzVHl1d0xKUFZDRU50dlNaTE8tMmFjUkR2MzZVLVJfX2R2VXdRNk5MaURqSQ?oc=5",
-      "published": "2026-12-14T14:57:02.000Z"
     },
     {
       "title": "3 Years Later, TMNT Unveils Michelangelo’s Official Mutant Mayhem Last Ronin Design",
@@ -162,6 +162,13 @@
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wTW1FNDNWVERzMnpMUEJyYl8xcHdNdlNQLUM3LVN1ZWxzQ1VuNE9wYV91RzdRWWZoRkd1MWRmMVdFbkFYcUhtN3ZKMEFnMGlmYVMyMFNTbnZpMEloNkc2NGtn?oc=5",
       "published": "2026-12-10T09:55:05.000Z"
+    },
+    {
+      "title": "‘Teenage Mutant Ninja Turtles: Holiday Special’ review",
+      "source": "AIPT",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQnl4cW5PMlllWldrQTBQWTh0YTdrTndRakVFQktFWXdSTkN2M1RMX3lLV3M3VjFZOWgwSjMzQ2xSdC1ycWtGN1JlV2oxRkpKVDJHU0NnYmI4a1o4YkRKMmRBekFCQ1M0NUkxQUludDAwemZfdFdiR3l1SFlmdzZFUGVQZFZmUS0tZmVsN2FSWQ?oc=5",
+      "published": "2026-12-08T12:59:00.000Z"
     },
     {
       "title": "Kevin Eastman",
@@ -413,13 +420,6 @@
       "source": "Bleeding Cool News",
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWZ5VEhIVkVialYwQWY3cno4WUZEaWlJMGtiMGN6NHd6RERvZ2R3VTJyZEY2WXJmSkI5bTNRNEdqN09tRnByN25pZ3Z6UnA4SW5zVjl0UVBSYld3SHNxbmFVOE1pWjNmX1JHZ2pEaGk1N2N0UDdLMXYyTnlCNGlMOU9TOGIzbS1IMFk2aVNUaGdUTFQtb1UtaWZfLWE?oc=5",
-      "published": "2026-10-08T07:00:00.000Z"
-    },
-    {
-      "title": "NYCC: Hello Kitty Goes Full Horror In 2027 As IDW Goes Dark",
-      "source": "Bleeding Cool News",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjA2NEhyOFZtWkd3Ry1SWnQzRU15dnZlSVVCbTQ1TTBPUnRiT0R2VVJxZzlya3FmVHhqQmtPZDRFdUlKRnFfeHRJbkxLa1pIRUJjTE1iczZSVWJ4R0VNRDlzYjRtNHRqUktpOG16ZVRqTUU1WkhXRGlqZ0hQUktwUlFROUQtRHc0WU1sY2h2ZG9oNko4dnc?oc=5",
       "published": "2026-10-08T07:00:00.000Z"
     }
   ]
