@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T15:24:27.491Z",
+  "updated": "2027-01-02T20:48:40.938Z",
   "sample": false,
   "items": [
     {
@@ -17,18 +17,18 @@
       "published": "2027-01-01T16:30:22.000Z"
     },
     {
+      "title": "The Ninja Turtles celebrate NYCC with not one, but two pop up events",
+      "source": "Gaming Age",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnVmbG02cFB2XzJzS1laSUNFaXBKNkhUNjVweGxvVzUyY0NRRzNSOG9rdDNkMmdvTjFVbFI3eF9COFlseVI2Mk01RElKRExfWkZpV1p1NHB3VzJqVVhEbkZ2NGFWSE1JNWliZllPaEtWMzY3c0xFSjVma0QzLWdCTU9ING5xOUNRTTJGdldlMTMyU2MzcnBMV0xuZmx2ZkdT0gGmAUFVX3lxTE1PbjJTRzR5dDhyQzB4TjBMV0F6em93djZPTVQ2Vm50NE5kTGFpWWZUbkVHOW95LXBrRHdDRkEybkw1Ym5HWDE0Y254ZTdxQ0Y5UVpNel9XeVBvbHdzb01qWGxNSXFYTnZKQnduUFdQQl9XX3ZYSEhUTE84Mm90THJ6MkdtZzVWRlVKeld3NFY0VTR4RlpFYmtkeUl2QXZlM09HUlRtcWc?oc=5",
+      "published": "2026-12-31T18:00:05.000Z"
+    },
+    {
       "title": "PostWarCards (@postwarcards)",
       "source": "Substack",
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Z1JGNXVQcjk0aG5zejJZUk9TbmFaSEFPcEhwX3JibXlJZXJTTkRiOHZ2RWVJRXF0OFlTSngwOHE4M0RMbXBXOEJqb0dMNmZwMXh4dGItVlhGREFvcTY3eA?oc=5",
       "published": "2026-12-30T23:35:00.000Z"
-    },
-    {
-      "title": "The Ninja Turtles celebrate NYCC with not one, but two pop up events",
-      "source": "Gaming Age",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnVmbG02cFB2XzJzS1laSUNFaXBKNkhUNjVweGxvVzUyY0NRRzNSOG9rdDNkMmdvTjFVbFI3eF9COFlseVI2Mk01RElKRExfWkZpV1p1NHB3VzJqVVhEbkZ2NGFWSE1JNWliZllPaEtWMzY3c0xFSjVma0QzLWdCTU9ING5xOUNRTTJGdldlMTMyU2MzcnBMV0xuZmx2ZkdT0gGmAUFVX3lxTE1PbjJTRzR5dDhyQzB4TjBMV0F6em93djZPTVQ2Vm50NE5kTGFpWWZUbkVHOW95LXBrRHdDRkEybkw1Ym5HWDE0Y254ZTdxQ0Y5UVpNel9XeVBvbHdzb01qWGxNSXFYTnZKQnduUFdQQl9XX3ZYSEhUTE84Mm90THJ6MkdtZzVWRlVKeld3NFY0VTR4RlpFYmtkeUl2QXZlM09HUlRtcWc?oc=5",
-      "published": "2026-12-28T19:58:26.000Z"
     },
     {
       "title": "Franchise: Teenage Mutant Ninja Turtles (India)",
@@ -120,6 +120,13 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQnl4cW5PMlllWldrQTBQWTh0YTdrTndRakVFQktFWXdSTkN2M1RMX3lLV3M3VjFZOWgwSjMzQ2xSdC1ycWtGN1JlV2oxRkpKVDJHU0NnYmI4a1o4YkRKMmRBekFCQ1M0NUkxQUludDAwemZfdFdiR3l1SFlmdzZFUGVQZFZmUS0tZmVsN2FSWQ?oc=5",
       "published": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Franchise: Teenage Mutant Ninja Turtles (Iceland)",
+      "source": "Box Office Mojo",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNG5NcjhCMm1lN1Q3MTlzaTFkNFJJZ0x0V2x4RjkweVlvLV82SFBEZkYybENyTk9RMlJVWXY5NjlTUW1Pam5OcVF4Mk1ac0NNVDI2R0lMZzJEZGFUM21pWm9KUWlCQUxSSU9NdHF5T1YzREdleTZzTjZiNldINGc4SmhUbXFTb3pzQlRZN0pmMVRHVEN2dHlBQ0E0azJVZ3Vjdmc?oc=5",
+      "published": "2026-12-08T04:16:25.000Z"
     },
     {
       "title": "Lost Teenage Mutant Ninja Turtles Episodes Will Finally Get Their Release (With A Comics Twist)",
@@ -413,13 +420,6 @@
       "source": "Comics Beat",
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0hUU0hfQXNjUExvNXE5c3BVbzJ4WHhfcGcxcExrWm13eTEzNmJSSjJoMTJ1am90cFdCeUZFNEE0T0hFT2tENlEtOGhIRHI4NDJGWHhvY0FDZ1FEc3J0enNyaVJvUF9UOVRCeGJ6LXRYUUhBSVRiSjlzSzNCYW9DcllNNA?oc=5",
-      "published": "2026-09-30T07:00:00.000Z"
-    },
-    {
-      "title": "IDW teases two major reveals for NYCC 2026 panel, reveals full signing schedule",
-      "source": "AIPT",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tc0FBNHNBREZTTlF6ek5QZ3ZXdjYtZG5XT1hvc1ZiWW5aUnpvc3FTRl93SnFUcGdXYjlDUUVtSHktS1M4Q0tJTGM2ckVsNTAwQXp1U1FuR3Zjcmt6NWdNZHozcUM0ZU9OQ0ZjWEhHYw?oc=5",
       "published": "2026-09-30T07:00:00.000Z"
     }
   ]
