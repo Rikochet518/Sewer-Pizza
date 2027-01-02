@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:55:35.443Z",
+  "updated": "2027-01-02T00:46:10.228Z",
   "sample": false,
   "items": [
     {
@@ -8,6 +8,13 @@
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13TTRCckUzSzZZWnpiRDFhcEpsdUstMUFUTVJSaC10OVlIb1JaTHNFa2RiTGZIYzhNZmpsenpncTJkZHIyenl2UHpsa3NWUHFOajVvTVFQYks1SS1RemctWVBka0dJOEtj?oc=5",
       "published": "2027-01-01T16:30:22.000Z"
+    },
+    {
+      "title": "PostWarCards (@postwarcards)",
+      "source": "Substack",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83Z1JGNXVQcjk0aG5zejJZUk9TbmFaSEFPcEhwX3JibXlJZXJTTkRiOHZ2RWVJRXF0OFlTSngwOHE4M0RMbXBXOEJqb0dMNmZwMXh4dGItVlhGREFvcTY3eA?oc=5",
+      "published": "2026-12-30T23:35:00.000Z"
     },
     {
       "title": "The Ninja Turtles celebrate NYCC with not one, but two pop up events",
@@ -63,13 +70,6 @@
       "source": "Comic Book Resources",
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wc2FKSTZwWV9HODNlZE1MYXNxQzlVejAxMnNwcTVBcmMzcXdrLVJ4YXp1cVJDQWxYV050OVk3YWFoVHhfZFZIRnZWcTVLOWlLWEM2ME9SR0ZHTXNEMm1oTUpmVEQ?oc=5",
-      "published": "2026-12-20T08:00:00.000Z"
-    },
-    {
-      "title": "Teenage Mutant Ninja Turtles The Last Ronin has changed developers and is coming to PS5 and PS6.",
-      "source": "GameGPU",
-      "category": "Games",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTRfcEdHNmNUYnMza3R6dHYtMGNjNzIxNXFXS3A3bFdOUGwyNmRxYk5DWVptdHcxVVFkVjFsa3ZPTmt0UDFiSGVJWHdQdWZLUFo1VTJxdDgtaHpVRmc3Nk5MeW1JYmxBSlN0T1Zac2VZZTNuaTBVQ3Fha2gtd2p1bHFGSVdtYTdSclZDc3A5NUpQZDlpRTR4R0thNUJ2R0ZteV9vbGI3Y1hrM0lYWGV4NE0wMkYxb1BHbnB5Yg?oc=5",
       "published": "2026-12-20T08:00:00.000Z"
     },
     {
@@ -220,24 +220,10 @@
       "published": "2026-11-11T08:00:00.000Z"
     },
     {
-      "title": "My pizza dinner with Matthew Rosenberg",
-      "source": "Comics Beat",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RYll5OGhqSGJRcjlFMUIwVF8zVHFHc0tWTWtETFZjcF81MXNsQnF1SENtbG5PMEVLc0hxVWxVOFVHRV8zcGlTVmlFSkdFYmh0TlJVLTh0YXlZYjM1Xy1sbG5zRS1FMWhFWHQ2U1JYcEMwZE5mcjBuRkxEdw?oc=5",
-      "published": "2026-11-11T08:00:00.000Z"
-    },
-    {
       "title": "Teenage Mutant Ninja Turtles: Splintered Fate ‘Shell Squad Co-Op Update’ now available",
       "source": "Gematsu",
       "category": "News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1lkMjNWYVBGa0d5MEJ6Vl95YjFlN1pVeDQ4VVh2em91OENXMUp3MW81VTluQTJFSFJ6Zm1zNlV5b0N2cWFXMkVrVXBBYnJhMHZHTk55VkZkbEJ1QkhveVVPX0JKT2JqcEx6YVo1Rkh3eUE1UHRmb2FJVk13X3hZWXByenFSckdNV01fVURWdnNxTzYxcjZnUW9ETUZZaG1xVFFTdDhjS1Y4Z3dKQ1FMTzhJaVVaQQ?oc=5",
-      "published": "2026-11-10T08:00:00.000Z"
-    },
-    {
-      "title": "Every Version of TMNT's Armaggon, Ranked",
-      "source": "Comic Book Resources",
-      "category": "News",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfYmdtQS13Wl83ZU90NHhiRmItSkR1cEJOeThsT0NqQWtmM2x0VDdxemRJX0gxTnVETVRETXpncUtERnBELXhhT1NfX3N5NzRFeTJwc3UzeURBVjN2NklETklpQUtoenZzbUE?oc=5",
       "published": "2026-11-10T08:00:00.000Z"
     },
     {
@@ -280,13 +266,6 @@
       "source": "www.cgcgrading.com",
       "category": "Events",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYzU5dm12SUVwWGh2ZGlYNUVBRm91ZVRuTDJnbkZhRmpYUDItUVBQaVlrcWpPVWtyT1Y5bkNTZEZmQXdYX0hQNmo5UGZpaXJIbTFjYVM1N19vdTNsYm9JNWNFOVdjMl90Ynl0TElNOXRtZ2NkUTRueWVLbkJBRnFRYkMwM0Ftc3RNQkNoNXRKNExBRUhqNjNSMXFUbXhmZw?oc=5",
-      "published": "2026-10-26T07:00:00.000Z"
-    },
-    {
-      "title": "NYCC '26: Sarah Myer reflects on drawing \"sad strange little men\" in TMNT: SATURDAY MORNING ADVENTURES",
-      "source": "Comics Beat",
-      "category": "Events",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYkZEbnFUQTRnS0hMNzBTV1NGZmxYRDIxdm9VTk1OOTljRmktdGsxSXNGVHh4SGhpZ1lrMEF6NHB3N0cyZG04ZlBOZE9ySlppZEl1eEVuZmVETlh3dkJXeFM2bzNTajRYSGM4akFSdTVLSEROSnRHb0pNdzlRYUdJSFZCczBiUQ?oc=5",
       "published": "2026-10-26T07:00:00.000Z"
     },
     {
@@ -416,11 +395,32 @@
       "published": "2026-10-03T07:00:00.000Z"
     },
     {
-      "title": "Teenage Mutant Ninja Turtles Confirms New Comic Series, All The Details",
-      "source": "ScreenRant",
-      "category": "Comics",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUnhTV2xqSnpBTHFiUHF1djNEaVowb19pdVBqclYtdXNhRTNyeEZuN01sY0lEYkdreUltV2NfS3JGRTJVYmozaWZqQTVKejFLeFFsaTFsN0VIa01NbE83STcxOXBtZXdUUE52bjV1RC1naVZRWVloNzY4N1Q3TTR2eVpXMUxrQmM?oc=5",
-      "published": "2026-10-01T07:00:00.000Z"
+      "title": "Interview: TEENY MUTANT NINJA TURTLES voice actors discuss their TMNT fandom",
+      "source": "Comics Beat",
+      "category": "News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0hUU0hfQXNjUExvNXE5c3BVbzJ4WHhfcGcxcExrWm13eTEzNmJSSjJoMTJ1am90cFdCeUZFNEE0T0hFT2tENlEtOGhIRHI4NDJGWHhvY0FDZ1FEc3J0enNyaVJvUF9UOVRCeGJ6LXRYUUhBSVRiSjlzSzNCYW9DcllNNA?oc=5",
+      "published": "2026-09-30T07:00:00.000Z"
+    },
+    {
+      "title": "IDW teases two major reveals for NYCC 2026 panel, reveals full signing schedule",
+      "source": "AIPT",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tc0FBNHNBREZTTlF6ek5QZ3ZXdjYtZG5XT1hvc1ZiWW5aUnpvc3FTRl93SnFUcGdXYjlDUUVtSHktS1M4Q0tJTGM2ckVsNTAwQXp1U1FuR3Zjcmt6NWdNZHozcUM0ZU9OQ0ZjWEhHYw?oc=5",
+      "published": "2026-09-30T07:00:00.000Z"
+    },
+    {
+      "title": "Dover Chamber announces 2025 annual award winners",
+      "source": "New Hampshire Union Leader",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcEd6dWhQRF84cV9DR08xMGQ1TllRd3RhUENmVy1xUGdWbGNEUTlESmVZUU5XVllLbGNOSG56R0tlRzJ1WEhUVUswbkF5MVRHR1lxNHJCcHVxNU04VTBVdW9BNTVtTVFxZEo1UTVQekdvMjVPeWxPd1MwY05STS1iblgtbjlXQTdkN0xDNUgxTQ?oc=5",
+      "published": "2026-09-29T11:58:31.000Z"
+    },
+    {
+      "title": "NH Marine lends gear used at ground zero to Woodman Museum i...",
+      "source": "New Hampshire Union Leader",
+      "category": "Events",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT3ViUEN0UUVYNUZfUFAzeUh1VGlGeVhmTGUxT0FkaWlGWlNNZDNST3R0NC11WmJ3Y3NBOXNCb1NaUGFJMVZzUEZCaXMzOV9ieGlTUVBzRDU3STJma3N5b2FGemtYSDFUNmlpRUNUeEN5cWgtdGVzT2hLalB0UjU4SXBET1MwdEp1LTlmT04zWGVUYzZVc1ZpTDdLT0RheEoxamtnMDJoNUNNMWxJTU42QWZuSWlzV010VGRRV3NOTVZielJFRWxZTnl5SQ?oc=5",
+      "published": "2026-09-28T23:07:18.000Z"
     }
   ]
 }
